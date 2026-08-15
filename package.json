@@ -60,6 +60,7 @@
     "@types/react-dom": "19.2.3",
     "@typescript/native-preview": "7.0.0-dev.20260523.1",
     "drizzle-kit": "0.31.9",
+    "just-bash": "^3.3.0",
     "microsandbox": "^0.5.7",
     "typescript": "5.9.3"
   }
